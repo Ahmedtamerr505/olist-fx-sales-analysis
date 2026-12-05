@@ -1,0 +1,11 @@
+# Python bytecode and cache folders are generated locally.
+__pycache__/
+*.py[cod]
+# Jupyter checkpoints are automatic backups, not project deliverables.
+.ipynb_checkpoints/
+# Local virtual environments should be recreated from requirements.txt.
+.venv/
+venv/
+# Operating-system metadata files are unrelated to the project.
+Thumbs.db
+.DS_Store

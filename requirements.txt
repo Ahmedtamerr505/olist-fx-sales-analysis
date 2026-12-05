@@ -1,0 +1,7 @@
+# Data loading, cleaning, aggregation, and table output.
+pandas>=2.2,<3.0
+# HTTP client for the first FX download; the pipeline also has a standard-library fallback.
+requests>=2.32,<3.0
+# Notebook interface and its Python kernel.
+jupyter>=1.1,<2.0
+ipykernel>=6.29,<7.0
