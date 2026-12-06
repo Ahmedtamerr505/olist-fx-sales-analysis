@@ -1,0 +1,11 @@
+customer_city,customer_state,total_orders,total_sales_usd,average_order_value,total_customers
+sao paulo,SP,15045,624027.69,41.48,14528
+rio de janeiro,RJ,6601,332531.77,50.38,6361
+belo horizonte,MG,2697,120593.07,44.71,2606
+brasilia,DF,2071,102433.73,49.46,2013
+curitiba,PR,1489,70833.14,47.57,1434
+porto alegre,RS,1342,64086.93,47.75,1292
+campinas,SP,1406,62150.81,44.2,1363
+salvador,BA,1188,61853.05,52.06,1154
+guarulhos,SP,1144,46592.83,40.73,1111
+niteroi,RJ,825,40219.36,48.75,788
