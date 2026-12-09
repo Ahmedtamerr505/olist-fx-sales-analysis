@@ -1,0 +1,9 @@
+order_status,orders,orders_with_items,value_brl,orders_without_items,percent_of_orders,percent_of_value
+delivered,96478,96478,15419773.75,0,97.02,97.33
+shipped,1107,1106,177129.34,1,1.11,1.12
+canceled,625,461,105885.72,164,0.63,0.67
+unavailable,609,6,2140.49,603,0.61,0.01
+invoiced,314,312,68988.75,2,0.32,0.44
+processing,301,301,69394.11,0,0.3,0.44
+created,5,0,0.0,5,0.01,0.0
+approved,2,2,241.08,0,0.0,0.0
