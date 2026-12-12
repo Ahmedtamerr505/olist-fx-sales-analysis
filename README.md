@@ -58,10 +58,17 @@ Use the project root as the working directory. The supplied project folder
 contains the Olist CSVs in `data/raw/olist/` and the cached exchange rates in
 `data/raw/brl_usd_rates.json`. If either input is absent after cloning, restore
 it from the project archive or follow the source instructions above. Install
-dependencies:
+dependencies in a project-local environment:
 
 ```bash
-python -m pip install -r requirements.txt
+python -m venv .venv
+```
+
+On Windows, install the dependencies and register the notebook kernel with:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m ipykernel install --user --name olist-fx-sales-analysis --display-name "Python (olist-fx-sales-analysis)"
 ```
 
 On the first run, while online, fetch and save rates for the Olist date window:
@@ -79,8 +86,10 @@ python -m src.build_delivered_sales
 `python -m src.pipeline` remains available as a compatibility command for
 existing notebook imports and earlier run instructions.
 
-The notebook can be opened from the project root and run after the pipeline has
-created the processed CSV. Paths are relative to the project root. For Google
+In VS Code, open the project root, choose the **Python (olist-fx-sales-analysis)**
+kernel in the notebook's kernel picker, then select **Run All**. The kernel
+environment includes the analysis, plotting, and notebook packages used by the
+root `notebook.ipynb`; paths are relative to the project root. For Google
 Colab, upload the project `data/` directory into the session; do not mount a
 personal Google Drive path.
 

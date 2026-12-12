@@ -1,0 +1,3 @@
+measure,basket_size_vs_order_value_brl,basket_size_vs_order_value_usd
+Pearson,0.1899330371529594,0.19050831660397546
+Spearman,0.22268887756399983,0.22255014507544882
